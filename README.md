@@ -46,3 +46,65 @@ As a [role], I want [goal], so that [benefit].
 ## Conclusion
 
 Stakeholder identification helps understand the roles and responsibilities of different users. User stories help developers understand user requirements and develop a user-friendly system using Agile methodology.
+# Set B: Acceptance Criteria, Definition of Ready and Definition of Done
+
+## 1. Acceptance Criteria (Given–When–Then)
+
+### User Story 1: Login to System
+- **Given:** The user has a registered account.
+- **When:** The user enters a valid username and password.
+- **Then:** The system allows the user to log in successfully.
+
+### User Story 2: Search Books
+- **Given:** The user is on the library system.
+- **When:** The user searches for a book by title or author.
+- **Then:** The system displays matching books.
+
+### User Story 3: Check Book Availability
+- **Given:** The user selects a book.
+- **When:** The user checks its availability.
+- **Then:** The system displays whether the book is available or not.
+
+### User Story 4: Issue Books
+- **Given:** The student is registered and the book is available.
+- **When:** The librarian issues the book.
+- **Then:** The system records the book issue successfully.
+
+### User Story 5: Return Books
+- **Given:** The student has borrowed a book.
+- **When:** The librarian accepts the returned book.
+- **Then:** The system updates the book status to Available.
+
+### User Story 6: View Due Dates
+- **Given:** The student has borrowed books.
+- **When:** The student opens the borrowed books section.
+- **Then:** The system displays the borrowed books and their due dates.
+
+## 2. Definition of Ready (DoR) Checklist
+
+A user story is ready for development when:
+
+- [ ] The user story is clear and understandable.
+- [ ] Acceptance criteria are defined.
+- [ ] Requirements are discussed and understood.
+- [ ] Business value is identified.
+- [ ] Dependencies are identified.
+- [ ] Required designs and documents are available.
+- [ ] The development team has estimated the story.
+
+## 3. Definition of Done (DoD) Checklist
+
+A user story is considered complete when:
+
+- [ ] All requirements are implemented.
+- [ ] All acceptance criteria are fulfilled.
+- [ ] Code is written and reviewed.
+- [ ] Unit and functional testing is completed.
+- [ ] All major bugs are fixed.
+- [ ] The feature is integrated into the system.
+- [ ] Documentation is completed.
+- [ ] Product Owner approves the work.
+
+## Conclusion
+
+Acceptance Criteria define the conditions that a user story must satisfy. Definition of Ready ensures that a story is ready for development. Definition of Done ensures that the completed work meets the required quality standards.
