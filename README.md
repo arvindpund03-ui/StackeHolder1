@@ -108,3 +108,23 @@ A user story is considered complete when:
 ## Conclusion
 
 Acceptance Criteria define the conditions that a user story must satisfy. Definition of Ready ensures that a story is ready for development. Definition of Done ensures that the completed work meets the required quality standards.
+# Set C: Agile Board Mapping
+
+## Agile Board
+
+| Backlog | To Do | In Progress | Review | Done |
+|---|---|---|---|---|
+| US-07: Generate Reports | US-02: Search Books | US-03: Issue Books | US-04: Check Book Availability | US-01: Manage User Accounts |
+| US-08: Reserve Books | US-05: View Due Dates | US-06: Return Books | US-09: Search Academic Books | US-10: Maintain System Security |
+
+## Description
+
+- **Backlog:** User stories planned for future development.
+- **To Do:** User stories ready to be started.
+- **In Progress:** User stories currently under development.
+- **Review:** User stories waiting for review and testing.
+- **Done:** User stories that are completed and approved.
+
+## Conclusion
+
+The Agile board helps the team organize user stories, track development progress, and manage work efficiently.
